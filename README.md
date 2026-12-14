@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="brandbun-ink-white-v2.svg">
-    <img src="brandbun-ink-v2.png" width="80" height="80" alt="brandbun ink-bun logo">
+    <img src="brandbun-ink-v2.svg" width="80" height="80" alt="brandbun ink-bun logo">
   </picture>
 </p>
 
@@ -55,7 +55,7 @@ This repository contains the published web build served by GitHub Pages.
 | --- | --- |
 | [index.html](index.html) | App entry point |
 | `index-*.js`, `index-*.css` | Compiled application and styles |
-| [brandbun-ink-v2.png](brandbun-ink-v2.png) | Primary ink-bun mark |
+| [brandbun-ink-v2.svg](brandbun-ink-v2.svg) | Primary ink-bun mark |
 | [brandbun-ink-white-v2.svg](brandbun-ink-white-v2.svg) | White mark for dark backgrounds |
 | [brandbun-brand-book.pdf](brandbun-brand-book.pdf) | Visual identity and usage guide |
 | [CNAME](CNAME) | Custom domain configuration |
