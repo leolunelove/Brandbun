@@ -104,3 +104,25 @@ Editorial descriptions and type-specimen sentences are written for this study; t
 - Noto IKEA is named in the brand's own historical identity announcement: https://www.ikea.com/global/en/newsroom/retail/ikea-announces-new-coworker-clothing-191113/
 - The type specimens use a labelled Noto Sans comparison. These locally bundled, Latin WOFF2 files were supplied by Google Fonts; the SIL OFL licence is included in `ikea/OFL.txt`. They are not IKEA's customised font files.
 - IKEA names, logo and photography remain the property of their respective rights holders. This reference does not imply approval or grant permission for reuse.
+
+## Food, fashion and lifestyle — 17 December 2026
+
+The eight studies use the brands’ published website images. The manifest records the exact rendition and source page for each. Inline SVGs keep the source paths and viewBox. Fill changes are recorded below. All live type specimens are comparisons using system faces or fonts already credited in this collection.
+
+- [Fishwife](https://eatfishwife.com/) supplied the website signature, salmon artwork, mackerel cartons and smokehouse photograph. All five colours were sampled from the signature.
+- [Rapha](https://www.rapha.cc/gb/en) published the black script SVG, race jersey portrait, overhead cycling shot and road scene.
+- [HAY](https://www.hay.com/inspiration/the-palissade-collection) published the black website mark and three outdoor photographs from the Palissade collection.
+- [Ghia](https://drinkghia.com/) published both SVGs and the bottle, can and case still lifes. The horizontal script uses the badge’s wine fill in place of inherited text colour.
+- [GANNI](https://www.ganni.com/en-gb/) published the white wordmark and butterfly SVGs, Bou bags and two fashion photographs. Images use the site’s 1100px renditions.
+- [Aarke](https://aarke.com/) published both wordmark PNGs, the coffee still life, the kitchen scene and the component layout.
+- [Graza](https://www.graza.co/) published the olive signature PNG, basket and bottle photographs.
+- [Vacation](https://vacation.inc/) published the pool and cap photography, Classic Whip pack and range image. The website SVG uses an editorial navy fill in place of inherited text colour.
+
+Swatches outside the identified artwork samples are editorial choices. All marks and images belong to their respective owners.
+
+## Fictional example guides
+
+Pip!, Lido Lento and Flipset FM are original brandbun examples. Their designer credits are fictional. The 18 SVGs in `examples/` use self-contained vector paths. Exact file names and dimensions are in `lib/example-guides.ts`. These guides remain separate from both the 20 independent studies and owner publications.
+
+- Lettering and small print use original paths, Inter and Fraunces. The type specimens also draw on Public Sans and IBM Plex Sans, credited above.
+- [Fraunces](https://github.com/google/fonts/tree/main/ofl/fraunces) is a Latin subset at weight 540, optical size 110, softness 58 and WONK 1. See [the included SIL Open Font Licence](examples/OFL.txt).
